@@ -1,0 +1,6 @@
+{
+  "name": "DLS 2027 Soccer",
+  "description": "Dream League Soccer 2027 style mobile football game with career mode, match engine, and team management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
